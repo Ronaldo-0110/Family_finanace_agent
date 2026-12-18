@@ -1,0 +1,17 @@
+account_id,owner,type,institution,name,balance,credit_limit,as_of
+A01,Raj,savings,Sahyadri Bank,Salary savings account,499126,,2026-12-16
+A02,Raj,credit,Sahyadri Bank,Platinum credit card,-104784,300000,2026-12-16
+A03,Mary,savings,Kaveri Bank,Salary savings account,290497,,2026-12-16
+A04,Mary,credit,Kaveri Bank,Rewards credit card,-3884,120000,2026-12-16
+A05,Ronaldo,savings,Kaveri Bank,Student savings account,6484,,2026-12-16
+A06,Martin,savings,Kaveri Bank,Senior citizen pension account,406525,,2026-12-16
+A08,Raj,MF,Mutual fund folio,Flexi Cap Fund - Direct Growth (Pavithra Education),732526,,2026-12-16
+A09,Raj,MF,Mutual fund folio,Balanced Advantage Fund - Direct Growth (House Fund),1344345,,2026-12-16
+A10,Raj,PPF,Post office / bank PPF,Public Provident Fund - Raj,2232321,,2026-12-16
+A11,Mary,PPF,Post office / bank PPF,Public Provident Fund - Mary,681908,,2026-12-16
+A12,Raj,Stocks,Demat (broker),Direct equity portfolio (demat),653168,,2026-12-16
+A13,Martin,FD,Kaveri Bank,Senior Citizen FD (8.2%),400000,,2026-12-16
+A07,Raj,FD,Kaveri Bank,"Emergency fund FD (joint with Mary, 7.1%)",721456,,2026-12-16
+A14,Raj,EPF,EPFO,Employees' Provident Fund - Raj,2887306,,2026-12-16
+A15,Mary,EPF,EPFO,Employees' Provident Fund - Mary,966120,,2026-12-16
+A16,Mary,Gold,RBI SGB (demat),Sovereign Gold Bonds 2021 Series,181692,,2026-12-16

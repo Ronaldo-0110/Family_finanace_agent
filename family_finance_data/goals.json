@@ -1,0 +1,94 @@
+[
+  {
+    "goal_id": "G1",
+    "goal": "Pavithra's higher education fund",
+    "beneficiary": "Pavithra",
+    "target_amount": 2500000,
+    "deadline": "2032-06-30",
+    "priority": "high",
+    "linked_accounts": [
+      "A08"
+    ],
+    "current_saved": 732526,
+    "monthly_contribution": 15000,
+    "assumed_return_pct": 11,
+    "notes": "Engineering/medical UG; target in today's rupees not inflation-adjusted"
+  },
+  {
+    "goal_id": "G2",
+    "goal": "House down payment (upgrade to 3BHK)",
+    "beneficiary": "Family",
+    "target_amount": 2000000,
+    "deadline": "2028-03-31",
+    "priority": "high",
+    "linked_accounts": [
+      "A09"
+    ],
+    "current_saved": 1344345,
+    "monthly_contribution": 20000,
+    "assumed_return_pct": 9,
+    "notes": "Plus 50% of annual bonus by family rule"
+  },
+  {
+    "goal_id": "G3",
+    "goal": "Emergency fund (6 months of expenses)",
+    "beneficiary": "Family",
+    "target_amount": 1000000,
+    "deadline": "ongoing",
+    "priority": "critical",
+    "linked_accounts": [
+      "A07"
+    ],
+    "current_saved": 721456,
+    "monthly_contribution": 0,
+    "assumed_return_pct": 7.1,
+    "notes": "Rule: keep >= 6 months of household expenses"
+  },
+  {
+    "goal_id": "G4",
+    "goal": "Grandfather's medical corpus",
+    "beneficiary": "Martin",
+    "target_amount": 500000,
+    "deadline": "ongoing",
+    "priority": "high",
+    "linked_accounts": [
+      "A13"
+    ],
+    "current_saved": 400000,
+    "monthly_contribution": 0,
+    "assumed_return_pct": 8.2,
+    "notes": "For costs not covered by health insurance (co-pay, PED waiting period)"
+  },
+  {
+    "goal_id": "G5",
+    "goal": "Raj & Mary retirement",
+    "beneficiary": "Raj, Mary",
+    "target_amount": 35000000,
+    "deadline": "2041-04-30",
+    "priority": "medium",
+    "linked_accounts": [
+      "A10",
+      "A11",
+      "A12",
+      "A14",
+      "A15"
+    ],
+    "current_saved": 7420823,
+    "monthly_contribution": 35400,
+    "assumed_return_pct": 9,
+    "notes": "Raj retires at 60"
+  },
+  {
+    "goal_id": "G6",
+    "goal": "New car (proposed)",
+    "beneficiary": "Family",
+    "target_amount": 1500000,
+    "deadline": "2027-12-31",
+    "priority": "low",
+    "linked_accounts": [],
+    "current_saved": 0,
+    "monthly_contribution": 0,
+    "assumed_return_pct": 0,
+    "notes": "Under discussion; replace 2014 Swift"
+  }
+]

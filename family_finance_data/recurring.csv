@@ -1,0 +1,30 @@
+recurring_id,name,member,account_id,category,amount,frequency,due_day,due_month,start_date,end_date,shared,mode,merchant,notes
+R01,Home loan EMI,Raj,A01,Loan EMI,41656,monthly,5,,2019-07-05,2039-06-05,yes,auto-debit,Navyug Housing Finance,Loan HL/CHN/2019/004512
+R02,Two-wheeler loan EMI,Mary,A03,Loan EMI,2925,monthly,10,,2024-03-10,2027-02-10,no,auto-debit,Kaveri Bank Auto Loans,"Activa loan, ends Feb 2027"
+R03,Pavithra education SIP,Raj,A01,Investment,15000,monthly,5,,2022-06-05,,yes,auto-debit,Flexi Cap Fund SIP (Pavithra Education),Linked to goal G1
+R04,House down-payment SIP,Raj,A01,Investment,20000,monthly,7,,2023-04-07,,yes,auto-debit,Balanced Advantage Fund SIP (House Fund),Linked to goal G2
+R05,PPF contribution - Raj,Raj,A01,Investment,10000,monthly,10,,2015-04-10,,no,netbanking,PPF Account - Raj,Retirement
+R06,PPF contribution - Mary,Mary,A03,Investment,5000,monthly,10,,2018-04-10,,no,netbanking,PPF Account - Mary,Retirement
+R07,Ronaldo pocket money,Raj,A01,Transfer,8000,monthly,1,,2024-07-01,,no,UPI,Transfer to Ronaldo,Pocket money
+R08,Grandfather household contribution,Martin,A06,Transfer,5000,monthly,1,,2023-01-01,,no,UPI,Transfer to Mary,Towards groceries
+R09,House help (maid),Mary,A03,Household Help,6000,monthly,1,,2022-01-01,,yes,cash,Lakshmi (house help),
+R10,Society maintenance,Raj,A01,Housing,3500,monthly,10,,2019-07-10,,yes,UPI,Velachery Greens Owners Assn,
+R11,Broadband,Raj,A02,Utilities,999,monthly,8,,2021-01-08,,yes,card,ACT Fibernet,
+R12,Family mobile postpaid,Raj,A02,Utilities,1499,monthly,15,,2022-01-15,,yes,card,Airtel Postpaid Family,4 connections
+R13,Electricity (bi-monthly),Raj,A01,Utilities,6200,bimonthly,12,,2019-07-12,,yes,UPI,TNEB Electricity,Average; higher in Apr-Jun
+R14,Netflix Premium,Raj,A02,Subscriptions,649,monthly,18,,2023-05-18,,yes,card,Netflix,Family TV account
+R15,Netflix Standard,Mary,A03,Subscriptions,499,monthly,3,,2026-04-03,,yes,UPI autopay,Netflix,Started on Mary's phone - second Netflix account
+R16,Spotify Premium,Ronaldo,A05,Subscriptions,119,monthly,22,,2024-08-22,,no,UPI autopay,Spotify,
+R17,Amazon Prime (annual),Raj,A02,Subscriptions,1499,yearly,14,2,2021-02-14,,yes,card,Amazon Prime,
+R18,Disney+ Hotstar (annual),Raj,A02,Subscriptions,1499,yearly,2,9,2023-09-02,,yes,card,Disney+ Hotstar,
+R19,Pavithra tuition classes,Mary,A03,Education,3000,monthly,7,,2024-06-07,,yes,UPI,Bright Minds Tuition Centre,Maths & Science
+R20,Pavithra Bharatanatyam class,Mary,A03,Education,1500,monthly,7,,2023-06-07,,yes,UPI,Natyalaya Dance School,
+R21,Ronaldo metro card recharge,Ronaldo,A05,Transport,500,monthly,2,,2024-07-02,,no,UPI,Chennai Metro Rail,
+R22,Grandfather medicines,Martin,A06,Medical,4200,monthly,5,,2021-01-05,,no,UPI,Apollo Pharmacy,"Diabetes, BP, cardiac meds"
+R23,Newspaper,Martin,A06,Household,450,monthly,3,,2015-01-03,,yes,cash,The Hindu (newspaper agent),
+R24,Pavithra school fees - Term 1,Mary,A03,Education,67200,yearly,10,6,2020-06-10,,yes,netbanking,Greenfield Vidyalaya,60% of annual fee (2026-27)
+R25,Pavithra school fees - Term 2,Mary,A03,Education,44800,yearly,10,10,2020-10-10,,yes,netbanking,Greenfield Vidyalaya,40% of annual fee (2026-27)
+R26,Ronaldo college fees,Raj,A01,Education,82000,semi-annual,10,"1,7",2024-07-10,2028-01-10,yes,netbanking,Anna Institute of Technology,Per semester (2026)
+R27,Health insurance premium,Mary,A03,Insurance,41200,yearly,1,8,2024-08-01,,yes,netbanking,Kaveri Shield General Insurance,"Family floater, SI Rs.10L"
+R28,Term insurance premium,Raj,A01,Insurance,24800,yearly,20,3,2020-03-20,2046-03-20,yes,netbanking,Sahyadri Life Assurance,Cover Rs.1.5 Cr
+R29,Car insurance,Raj,A01,Insurance,11200,yearly,5,11,2014-11-05,,yes,netbanking,Kaveri Shield General Insurance,2014 Maruti Swift

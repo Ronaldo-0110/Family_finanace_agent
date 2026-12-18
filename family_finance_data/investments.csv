@@ -1,0 +1,11 @@
+investment_id,account_id,member,asset_type,name,invested,current_value,gain_pct,monthly_sip,start_date,linked_goal,as_of
+I01,A08,Raj,MF,Flexi Cap Fund - Direct Growth (Pavithra Education),564000,732526,29.9,15000,2022-06-05,G1,2026-12-16
+I02,A09,Raj,MF,Balanced Advantage Fund - Direct Growth (House Fund),1125000,1344345,19.5,20000,2023-04-07,G2,2026-12-16
+I03,A10,Raj,PPF,Public Provident Fund - Raj,1420000,2232321,57.2,10000,2015-04-10,G5,2026-12-16
+I04,A11,Mary,PPF,Public Provident Fund - Mary,500000,681908,36.4,5000,2018-04-10,G5,2026-12-16
+I05,A12,Raj,Stocks,Direct equity portfolio (demat),350000,653168,86.6,0,2017-08-01,G5,2026-12-16
+I06,A13,Martin,FD,Senior Citizen FD (8.2%),400000,400000,0.0,0,2023-01-01,G4,2026-12-16
+I07,A07,Raj,FD,"Emergency fund FD (joint with Mary, 7.1%)",600000,721456,20.2,0,2023-06-15,G3,2026-12-16
+I08,A14,Raj,EPF,Employees' Provident Fund - Raj,1795600,2887306,60.8,14400,2005-07-01,G5,2026-12-16
+I09,A15,Mary,EPF,Employees' Provident Fund - Mary,664000,966120,45.5,6000,2012-06-01,G5,2026-12-16
+I10,A16,Mary,Gold,Sovereign Gold Bonds 2021 Series,98000,181692,85.4,0,2021-03-01,,2026-12-16

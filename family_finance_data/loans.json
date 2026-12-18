@@ -1,0 +1,63 @@
+[
+  {
+    "loan_id": "L01",
+    "loan_type": "home_loan",
+    "borrower": "Raj",
+    "co_borrower": "Mary",
+    "lender": "Navyug Housing Finance Ltd.",
+    "account_no": "HL/CHN/2019/004512",
+    "principal": 4800000,
+    "rate_pct": 8.5,
+    "rate_type": "floating",
+    "tenure_months": 240,
+    "emi": 41656,
+    "emi_day": 5,
+    "start_date": "2019-06-20",
+    "first_emi_date": "2019-07-05",
+    "end_date": "2039-06-05",
+    "emis_paid": 90,
+    "emis_remaining": 150,
+    "outstanding": 3840810,
+    "paid_from_account": "A01",
+    "prepayment_rules": {
+      "penalty": "none for floating-rate individual borrowers",
+      "minimum_amount": 41656,
+      "max_per_financial_year": 4,
+      "default_effect": "reduces tenure, EMI unchanged",
+      "emi_reduction_fee": "Rs.1,000 + GST on written request",
+      "source": "home_loan_agreement.pdf Section 7"
+    },
+    "tax_benefits": "80C principal up to 1.5L; 24(b) interest up to 2L (old regime)",
+    "property": "2BHK flat, Velachery Greens, Chennai"
+  },
+  {
+    "loan_id": "L02",
+    "loan_type": "two_wheeler_loan",
+    "borrower": "Mary",
+    "co_borrower": null,
+    "lender": "Kaveri Bank",
+    "account_no": "TW/2024/77821",
+    "principal": 90000,
+    "rate_pct": 10.5,
+    "rate_type": "fixed",
+    "tenure_months": 36,
+    "emi": 2925,
+    "emi_day": 10,
+    "start_date": "2024-02-26",
+    "first_emi_date": "2024-03-10",
+    "end_date": "2027-02-10",
+    "emis_paid": 34,
+    "emis_remaining": 2,
+    "outstanding": 5775,
+    "paid_from_account": "A03",
+    "prepayment_rules": {
+      "penalty": "3% of principal prepaid",
+      "minimum_amount": null,
+      "max_per_financial_year": null,
+      "default_effect": "foreclosure only",
+      "source": "loan sanction letter (not on file)"
+    },
+    "tax_benefits": "none",
+    "property": "Honda Activa 6G"
+  }
+]

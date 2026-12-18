@@ -1,0 +1,14 @@
+# Pinned to the versions the app and evals were tested with (also used by the Azure build).
+# Step 1 - data generation
+fpdf2==2.9.0
+pypdf==7.4.0
+# Step 2 - SQL + RAG tools
+duckdb==2.0.1
+chromadb==1.5.9
+openai==3.72.0
+python-dotenv==1.2.4
+
+# Step 4 - UI
+streamlit==1.68.0
+pandas==3.1.2
+altair==6.4.0

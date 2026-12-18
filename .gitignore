@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# local stores built later
+chroma_db/
+*.duckdb
+memory/
+
+# deployment package
+build/

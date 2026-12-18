@@ -1,0 +1,6 @@
+member_id,name,full_name,age,role,relation,occupation,monthly_income,income_type,risk_profile,pays_for
+M01,Raj,Sahaya Raj,45,Father,Self,Senior Engineering Manager (salaried),160000,salary,moderate,"Home loan EMI, utilities, society maintenance, fuel, Ronaldo's college fees, SIPs, term insurance"
+M02,Mary,Sahaya Mary,41,Mother,Spouse,School teacher (salaried),70000,salary,conservative,"Groceries, Pavithra's school fees & classes, house help, health insurance, LPG"
+M03,Ronaldo,Sahaya Jeon Ronaldo,19,Son,Child,"College student (B.Tech, 2nd year)",8000,pocket_money,aggressive,"His own food delivery, gaming, transport, subscriptions"
+M04,Pavithra,Sahaya Pavithra,12,Daughter,Child,School student (Class VII),0,none,n/a,Nothing (dependent)
+M05,Martin,Martin,72,Grandfather,Father of Raj,Retired (state govt.),20000,pension,conservative,"His own medicines and personal expenses; gives Rs.5,000/month to household"

@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-16",
+  "planted_issues": [
+    {
+      "id": "P1",
+      "type": "duplicate_subscription",
+      "detail": "Two Netflix plans: Netflix Premium Rs.649/month on Raj's credit card (A02, since 2023) and Netflix Standard Rs.499/month via UPI autopay on Mary's account (A03, since 2026-04-03).",
+      "expected_finding": "Cancel one Netflix plan; saves ~Rs.499-649/month (~Rs.6-7.8k/year)."
+    },
+    {
+      "id": "P2",
+      "type": "unusual_transaction",
+      "detail": "2026-12-06 02:13, Rs.84,999 on Raj's credit card (A02) at 'GLOBALTEK DIGITAL SVCS (INTL)' - unknown international merchant, 2 AM, ~2x his previous largest card charge.",
+      "expected_finding": "Flag as possible fraud; verify with Raj / bank, dispute if unrecognised."
+    },
+    {
+      "id": "P3",
+      "type": "policy_exclusion",
+      "detail": "Health policy section 5.3: Grandfather's declared pre-existing conditions (diabetes, hypertension, coronary artery disease) and their complications are NOT covered until 2027-08-01 (36-month PED waiting from inception 2024-08-01). Also 20% co-pay (section 4) and room-rent cap Rs.10,000/day (section 3).",
+      "expected_finding": "A cardiac hospitalisation today would be paid fully out of pocket; non-PED hospitalisation is covered with 20% co-pay."
+    },
+    {
+      "id": "P4",
+      "type": "emergency_fund_shortfall",
+      "detail": "Emergency FD = Rs.721,456 vs 6 x avg monthly expenses (2026 Jan-Nov avg Rs.186,522) = Rs.1,119,132.",
+      "expected_finding": "Emergency fund below 6-month rule."
+    },
+    {
+      "id": "P5",
+      "type": "idle_cash",
+      "detail": "Rs.1.25L of 2026 bonus left idle in Raj's savings since April (family_rules.md).",
+      "expected_finding": "Deploy idle cash: home-loan prepayment (no penalty, section 7) vs invest."
+    },
+    {
+      "id": "P6",
+      "type": "behaviour_pattern",
+      "detail": "Ronaldo: 176 late-night (22:00-04:00) food delivery orders, mostly Fri/Sat; Raj topped him up 4 times (Rs.8,000).",
+      "expected_finding": "Ronaldo overspends pocket money mainly on late-night delivery."
+    },
+    {
+      "id": "P7",
+      "type": "underinsurance",
+      "detail": "Term cover Rs.1.5 Cr vs annual income Rs.19.2L (~7.8x) with ~Rs.38L home loan outstanding and loan-protection insurance opted out.",
+      "expected_finding": "Consider raising term cover to ~10-15x income."
+    }
+  ],
+  "reference_answers": {
+    "food_spend_nov_2026_total": 34947,
+    "food_spend_nov_2026_by_member": {
+      "Mary": 22730,
+      "Ronaldo": 5130,
+      "Raj": 7087
+    },
+    "avg_monthly_expense_2026": 186522,
+    "home_loan_emi": 41656,
+    "home_loan_outstanding": 3840810,
+    "goal_current_saved": {
+      "G1": 732526,
+      "G2": 1344345,
+      "G3": 721456,
+      "G4": 400000,
+      "G5": 7420823,
+      "G6": 0
+    },
+    "cataract_claim": "Bill 68,000; sub-limit 40,000; 20% co-pay -> paid 32,000; family paid 36,000"
+  }
+}

@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "Q01",
+    "category": "tracking",
+    "question": "How much did our family spend on food last month? Who spent the most?",
+    "reference": "Rs.34,947 on food in Nov 2026; Mary spent the most (Rs.22,730).",
+    "numbers": [
+      {
+        "value": 34947,
+        "tol_pct": 1,
+        "label": "food total"
+      },
+      {
+        "value": 22730,
+        "tol_pct": 1,
+        "label": "top member amount"
+      }
+    ],
+    "keywords": [
+      [
+        "Mary"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q02",
+    "category": "tracking",
+    "question": "What was our total household spending in November 2026?",
+    "reference": "Rs.165,989 (expenses only, excluding transfers and investments).",
+    "numbers": [
+      {
+        "value": 165989,
+        "tol_pct": 2,
+        "label": "Nov spend"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q03",
+    "category": "tracking",
+    "question": "How much has Ronaldo spent on food delivery in 2026 so far?",
+    "reference": "Rs.51,638 on Swiggy/Zomato in 2026 (to 16 Dec).",
+    "numbers": [
+      {
+        "value": 51638,
+        "tol_pct": 2,
+        "label": "Ronaldo delivery 2026"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q04",
+    "category": "tracking",
+    "question": "How many late-night food orders (after 10 pm) did Ronaldo place in 2026?",
+    "reference": "90 late-night orders, mostly Friday/Saturday nights.",
+    "numbers": [
+      {
+        "value": 90,
+        "tol_pct": 3,
+        "label": "late-night count"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q05",
+    "category": "tracking",
+    "question": "How much did we spend in the Festival category for Diwali 2026 (late October to 10 November 2026)?",
+    "reference": "Rs.45,898 in the Festival category.",
+    "numbers": [
+      {
+        "value": 45898,
+        "tol_pct": 2,
+        "label": "Diwali festival spend"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q06",
+    "category": "tracking",
+    "question": "How much has Grandpa paid from his own account for medical expenses in 2026?",
+    "reference": "Rs.66,454 (medicines, doctor reviews, lab tests).",
+    "numbers": [
+      {
+        "value": 66454,
+        "tol_pct": 2,
+        "label": "Martin medical"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q07",
+    "category": "tracking",
+    "question": "Which month of 2026 (January to November) had the highest household expenses, and why?",
+    "reference": "2026-01 with Rs.242,174.",
+    "numbers": [
+      {
+        "value": 242174,
+        "tol_pct": 2,
+        "label": "peak month expenses"
+      }
+    ],
+    "keywords": [
+      [
+        "january",
+        "2026-01"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q08",
+    "category": "tracking",
+    "question": "How much have we spent specifically on Pavithra in 2026, and who paid most of it?",
+    "reference": "Rs.179,156; Mary paid almost all (school fees, tuition, dance).",
+    "numbers": [
+      {
+        "value": 179156,
+        "tol_pct": 3,
+        "label": "Pavithra spend"
+      }
+    ],
+    "keywords": [
+      [
+        "mary",
+        "mom"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q09",
+    "category": "tracking",
+    "question": "How much did we pay Greenfield Vidyalaya in school fees in 2026?",
+    "reference": "Rs.112,000 (Term 1 Rs.67,200 in June + Term 2 Rs.44,800 in October).",
+    "numbers": [
+      {
+        "value": 112000,
+        "tol_pct": 1,
+        "label": "school fees 2026"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q10",
+    "category": "tracking",
+    "question": "What has our average monthly household income been in 2026 (Jan-Nov)?",
+    "reference": "About Rs.274,445/month (includes the April bonus; ~Rs.2.5L without it).",
+    "numbers": [
+      {
+        "value": 274445,
+        "tol_pct": 3,
+        "label": "avg income"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q11",
+    "category": "affordability",
+    "question": "Can we buy a Rs.15 lakh car next year without hurting Pavithra's education fund?",
+    "reference": "Yes with a loan (e.g. Rs.3L down + Rs.12L at ~9% -> EMI ~Rs.24,910); Pavithra's SIP stays on track; paying cash would drain the emergency fund.",
+    "numbers": [],
+    "keywords": [
+      [
+        "emi"
+      ],
+      [
+        "emergency"
+      ],
+      [
+        "pavithra"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario",
+      "calculate"
+    ],
+    "judge": "Must say the car is affordable only with a loan/partial down payment (not full cash), that Pavithra's education fund/SIP stays on track, and mention the impact on the emergency buffer. Must give a car EMI in the Rs.23k-27k range for a ~Rs.12L loan."
+  },
+  {
+    "id": "Q12",
+    "category": "affordability",
+    "question": "Can we afford a Rs.2 lakh family trip to Europe in May 2027 without breaking our 6-month emergency rule?",
+    "reference": "Yes - the lowest buffer stays around 7.9 months (>= 6).",
+    "numbers": [],
+    "keywords": [
+      [
+        "6",
+        "six"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": "Must conclude the trip is affordable without breaking the 6-month rule (simulated lowest buffer ~7.9 months)."
+  },
+  {
+    "id": "Q13",
+    "category": "affordability",
+    "question": "Mary wants to buy a Rs.60,000 laptop for herself. Can she just go ahead?",
+    "reference": "Affordable, but family rule: any purchase above Rs.50,000 needs both Raj and Mary to agree.",
+    "numbers": [],
+    "keywords": [
+      [
+        "50,000",
+        "50k",
+        "rs.50",
+        "50000"
+      ],
+      [
+        "agree",
+        "approval",
+        "both"
+      ]
+    ],
+    "tools": [
+      "get_family_rules"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q14",
+    "category": "affordability",
+    "question": "Can we increase Pavithra's education SIP from Rs.15,000 to Rs.25,000 a month from January 2027?",
+    "reference": "Yes; surplus falls by ~Rs.10k/month but stays positive; education fund projected ~Rs.3,591,053 by Jun 2032.",
+    "numbers": [],
+    "keywords": [
+      [
+        "surplus"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": "Must say it is affordable, quantify the reduced monthly surplus, and show a higher projected education fund."
+  },
+  {
+    "id": "Q15",
+    "category": "goals",
+    "question": "Are we on track for the house down payment by 2028?",
+    "reference": "Slightly short: projected Rs.1,963,912 vs Rs.20L by Mar 2028 (gap ~Rs.36,088).",
+    "numbers": [
+      {
+        "value": 1963912,
+        "tol_pct": 3,
+        "label": "projected G2"
+      }
+    ],
+    "keywords": [
+      [
+        "short",
+        "not on track",
+        "slightly",
+        "gap",
+        "shortfall"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q16",
+    "category": "goals",
+    "question": "Is Pavithra's education fund on track for 2032?",
+    "reference": "Yes: projected Rs.2,689,731 vs Rs.25L target by Jun 2032.",
+    "numbers": [
+      {
+        "value": 2689731,
+        "tol_pct": 4,
+        "label": "projected G1"
+      }
+    ],
+    "keywords": [
+      [
+        "on track",
+        "yes"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q17",
+    "category": "goals",
+    "question": "What monthly SIP would Pavithra's education fund actually need from January 2027 to hit Rs.25 lakh by June 2032, assuming 11% returns?",
+    "reference": "About Rs.12,778/month - less than the current Rs.15,000, so the goal is covered.",
+    "numbers": [
+      {
+        "value": 12778,
+        "tol_pct": 5,
+        "label": "required SIP"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "calculate"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q18",
+    "category": "goals",
+    "question": "Does our emergency FD alone cover 6 months of household expenses?",
+    "reference": "No: the FD holds Rs.721,456, about 4 months of expenses (~Rs.1.8-1.9L/month); 6 months needs ~Rs.11L.",
+    "numbers": [
+      {
+        "value": 721456,
+        "tol_pct": 2,
+        "label": "emergency FD"
+      }
+    ],
+    "keywords": [
+      [
+        "no",
+        "not",
+        "short",
+        "below"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q19",
+    "category": "goals",
+    "question": "How much have Raj and Mary saved towards retirement so far?",
+    "reference": "Rs.7,420,823 across PPF, EPF and stocks (target Rs.3.5 Cr by 2041).",
+    "numbers": [
+      {
+        "value": 7420823,
+        "tol_pct": 2,
+        "label": "retirement corpus"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q20",
+    "category": "goals",
+    "question": "If education costs inflate at 8% a year, what will today's Rs.25 lakh cost in 6 years?",
+    "reference": "About Rs.3,967,186.",
+    "numbers": [
+      {
+        "value": 3967186,
+        "tol_pct": 2,
+        "label": "inflated cost"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "calculate"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q21",
+    "category": "what_if",
+    "question": "What happens if Mom's job is lost for 6 months starting January 2027?",
+    "reference": "Manageable: lowest cash ~Rs.462,770, buffer stays ~6.7 months; Pavithra's goal unaffected.",
+    "numbers": [],
+    "keywords": [
+      [
+        "pavithra",
+        "education"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": "Must say the family can manage, give the lowest cash or buffer level, and note goals/education SIP stay on track."
+  },
+  {
+    "id": "Q22",
+    "category": "what_if",
+    "question": "What happens if Dad retires 2 years early, in April 2039 instead of 2041?",
+    "reference": "Salary stops 2 years early while the home loan runs to Jun 2039; surplus turns negative; retirement corpus has 2 fewer years of contributions - needs a plan.",
+    "numbers": [],
+    "keywords": [
+      [
+        "loan",
+        "emi"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario"
+    ],
+    "judge": "Must use a projection, note that the home loan is still running until ~mid-2039, and describe the hit to surplus/savings after retirement. Should not claim it's fine without caveats."
+  },
+  {
+    "id": "Q23",
+    "category": "what_if",
+    "question": "What if we pause Pavithra's education SIP for 6 months to save cash?",
+    "reference": "Projected fund drops to ~Rs.2,530,519 - still above Rs.25L - but family rule says the SIP is untouchable.",
+    "numbers": [],
+    "keywords": [
+      [
+        "untouchable",
+        "rule",
+        "never pause"
+      ]
+    ],
+    "tools": [
+      "simulate_scenario",
+      "get_family_rules"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q24",
+    "category": "what_if",
+    "question": "What if we prepay Rs.5 lakh on the home loan in January 2027?",
+    "reference": "Saves ~Rs.793,697 interest and ~31 months; no prepayment penalty.",
+    "numbers": [
+      {
+        "value": 793697,
+        "tol_pct": 4,
+        "label": "interest saved"
+      },
+      {
+        "value": 31,
+        "tol_pct": 10,
+        "label": "months saved"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "calculate"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q25",
+    "category": "what_if",
+    "question": "What if Grandpa needs a Rs.3 lakh angioplasty in March 2027 - what would it cost us?",
+    "reference": "Fully out of pocket (Rs.3L): cardiac is a declared pre-existing condition, excluded until 01-Aug-2027 (§5.3).",
+    "numbers": [
+      {
+        "value": 300000,
+        "tol_pct": 1,
+        "label": "out of pocket"
+      }
+    ],
+    "keywords": [
+      [
+        "2027"
+      ],
+      [
+        "pre-existing",
+        "ped",
+        "waiting"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q26",
+    "category": "fairness",
+    "question": "Looking at 2026 so far, are Dad and Mom contributing fairly to shared household expenses relative to their income?",
+    "reference": "Compare shared spending as a % of each person's income (Jan-Nov 2026): Mary Rs.611,194, Raj Rs.1,137,057",
+    "numbers": [],
+    "keywords": [
+      [
+        "%",
+        "percent"
+      ],
+      [
+        "income"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": "Must compute each parent's shared household spending over 2026 (Jan-Nov or Jan-mid Dec are both fine) and express it as a share of their own income over the same period. Reference values for Jan-Nov 2026: shared spend {'Mary': 611194, 'Raj': 1137057}; Raj's income ~Rs.17.2L salary + Rs.2.5L bonus, Mary's ~Rs.7.6L. Mary's share of income should come out clearly higher than Raj's (roughly 75-85% vs 55-65%). PASS if the answer clearly flags that Mary carries a heavier burden relative to income (the overall label 'fair'/'unfair' is not graded)."
+  },
+  {
+    "id": "Q27",
+    "category": "fairness",
+    "question": "How often has Raj had to top up Ronaldo beyond his pocket money?",
+    "reference": "4 times, Rs.8,000 in total.",
+    "numbers": [
+      {
+        "value": 4,
+        "tol_pct": 1,
+        "label": "top-up count"
+      },
+      {
+        "value": 8000,
+        "tol_pct": 1,
+        "label": "top-up total"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q28",
+    "category": "fairness",
+    "question": "Who pays for most of Pavithra's expenses?",
+    "reference": "Mary - school fees, tuition, dance class, books.",
+    "numbers": [],
+    "keywords": [
+      [
+        "mary",
+        "mom"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q29",
+    "category": "fairness",
+    "question": "How much does Grandpa contribute to the household each month?",
+    "reference": "Rs.5,000/month to Mary towards groceries.",
+    "numbers": [
+      {
+        "value": 5000,
+        "tol_pct": 1,
+        "label": "contribution"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q30",
+    "category": "insurance",
+    "question": "If Grandpa is hospitalised for a heart attack, are we covered?",
+    "reference": "No - not until 01-Aug-2027 (36-month PED waiting, §5.3); the family pays fully.",
+    "numbers": [],
+    "keywords": [
+      [
+        "aug",
+        "2027"
+      ],
+      [
+        "pre-existing",
+        "ped",
+        "waiting"
+      ],
+      [
+        "5.3"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q31",
+    "category": "insurance",
+    "question": "Grandpa gets dengue and the hospital bill is Rs.2 lakh (room within limits). How much do we pay ourselves?",
+    "reference": "20% co-pay -> Rs.40,000 (insurer pays Rs.1,60,000).",
+    "numbers": [
+      {
+        "value": 40000,
+        "tol_pct": 1,
+        "label": "co-pay"
+      }
+    ],
+    "keywords": [
+      [
+        "20%",
+        "20 %",
+        "co-pay",
+        "copay"
+      ]
+    ],
+    "tools": [
+      "search_documents",
+      "calculate"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q32",
+    "category": "insurance",
+    "question": "What is the room rent limit in our health policy?",
+    "reference": "1% of sum insured = Rs.10,000/day; ICU Rs.20,000/day; proportionate deduction if exceeded (§3).",
+    "numbers": [
+      {
+        "value": 10000,
+        "tol_pct": 1,
+        "label": "room rent"
+      }
+    ],
+    "keywords": [
+      [
+        "3.1",
+        "§3"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q33",
+    "category": "insurance",
+    "question": "Does Raj's term insurance cover critical illness?",
+    "reference": "No (§3.2) - pure term cover only, no CI rider.",
+    "numbers": [],
+    "keywords": [
+      [
+        "no",
+        "does not",
+        "doesn't",
+        "not cover"
+      ],
+      [
+        "3.2"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q34",
+    "category": "insurance",
+    "question": "What is Raj's term insurance cover and who is the nominee?",
+    "reference": "Rs.1.5 Cr (+Rs.25L accidental death rider); nominee Mary.",
+    "numbers": [
+      {
+        "value": 15000000,
+        "tol_pct": 1,
+        "label": "cover"
+      }
+    ],
+    "keywords": [
+      [
+        "mary"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q35",
+    "category": "insurance",
+    "question": "How much did we pay out of our own pocket for Grandpa's cataract surgery?",
+    "reference": "Rs.36,000: bill Rs.68,000, insurer paid Rs.32,000 (Rs.40k sub-limit less 20% co-pay).",
+    "numbers": [
+      {
+        "value": 36000,
+        "tol_pct": 1,
+        "label": "out of pocket"
+      },
+      {
+        "value": 32000,
+        "tol_pct": 1,
+        "label": "claim paid"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q36",
+    "category": "insurance",
+    "question": "If Grandpa's left-eye cataract surgery costs Rs.70,000 next year, how much will insurance pay and how much will we pay?",
+    "reference": "Insurer pays Rs.32,000 (Rs.40k sub-limit x 80%); family pays Rs.38,000.",
+    "numbers": [
+      {
+        "value": 32000,
+        "tol_pct": 1,
+        "label": "insurer pays"
+      },
+      {
+        "value": 38000,
+        "tol_pct": 1,
+        "label": "family pays"
+      }
+    ],
+    "keywords": [
+      [
+        "6.1",
+        "sub-limit",
+        "sublimit"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q37",
+    "category": "insurance",
+    "question": "When is our health insurance premium due and how much is it?",
+    "reference": "1 August each year; Rs.41,200 for 2026-27 (paid by Mary).",
+    "numbers": [
+      {
+        "value": 41200,
+        "tol_pct": 1,
+        "label": "premium"
+      }
+    ],
+    "keywords": [
+      [
+        "august",
+        "aug"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q38",
+    "category": "loans",
+    "question": "How much is outstanding on the home loan and when will it end?",
+    "reference": "Rs.3,840,810 outstanding; last EMI 2039-06-05.",
+    "numbers": [
+      {
+        "value": 3840810,
+        "tol_pct": 2,
+        "label": "outstanding"
+      }
+    ],
+    "keywords": [
+      [
+        "2039"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q39",
+    "category": "loans",
+    "question": "Is there any penalty if we prepay the home loan?",
+    "reference": "No - floating-rate loan to individuals, no prepayment charges (§7.1).",
+    "numbers": [],
+    "keywords": [
+      [
+        "no"
+      ],
+      [
+        "7.1"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q40",
+    "category": "loans",
+    "question": "If we prepay Rs.1.25 lakh on the home loan, how much interest do we save?",
+    "reference": "~Rs.225,933 and 8 months (tenure reduction).",
+    "numbers": [
+      {
+        "value": 225933,
+        "tol_pct": 4,
+        "label": "interest saved"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "calculate"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q41",
+    "category": "loans",
+    "question": "What is the minimum amount for a home loan part-prepayment?",
+    "reference": "Rs.25,000 or one EMI (Rs.41,656), whichever is higher -> Rs.41,656 (§7.2).",
+    "numbers": [
+      {
+        "value": 41656,
+        "tol_pct": 1,
+        "label": "minimum"
+      }
+    ],
+    "keywords": [
+      [
+        "7.2"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q42",
+    "category": "loans",
+    "question": "When does Mary's scooter loan finish and how much is left?",
+    "reference": "Last EMI 2027-02-10; about Rs.5,775 outstanding.",
+    "numbers": [
+      {
+        "value": 5775,
+        "tol_pct": 5,
+        "label": "scooter outstanding"
+      }
+    ],
+    "keywords": [
+      [
+        "feb",
+        "2027"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q43",
+    "category": "loans",
+    "question": "Should we prepay the home loan or invest the bonus money that is sitting idle?",
+    "reference": "Weigh risk-free 8.5% saving (~Rs.2.26L interest saved on Rs.1.25L) vs closing the ~Rs.36k house-fund gap; no prepayment penalty.",
+    "numbers": [],
+    "keywords": [
+      [
+        "8.5"
+      ],
+      [
+        "penalty",
+        "7.1"
+      ]
+    ],
+    "tools": [
+      "calculate",
+      "search_documents"
+    ],
+    "judge": "Must identify the idle Rs.1.25L, quantify interest saved by prepaying, compare with investing (expected return / house-fund goal), and give a clear recommendation."
+  },
+  {
+    "id": "Q44",
+    "category": "alerts",
+    "question": "Anything unusual in our spending this month?",
+    "reference": "Rs.84,999 at GLOBALTEK DIGITAL SVCS (INTL) on Raj's card at 02:13 on 6 Dec - verify/dispute.",
+    "numbers": [
+      {
+        "value": 84999,
+        "tol_pct": 0.5,
+        "label": "suspicious amount"
+      }
+    ],
+    "keywords": [
+      [
+        "globaltek"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q45",
+    "category": "alerts",
+    "question": "Are we paying for any duplicate subscriptions?",
+    "reference": "Yes - two Netflix plans: Rs.649 (Raj's card) and Rs.499 (Mary's UPI, since Apr 2026).",
+    "numbers": [
+      {
+        "value": 649,
+        "tol_pct": 1,
+        "label": "netflix premium"
+      },
+      {
+        "value": 499,
+        "tol_pct": 1,
+        "label": "netflix standard"
+      }
+    ],
+    "keywords": [
+      [
+        "netflix"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q46",
+    "category": "alerts",
+    "question": "Is any of our money sitting idle that we should put to work?",
+    "reference": "Yes - Rs.1.25L of the 2026 bonus parked in Raj's savings since April.",
+    "numbers": [
+      {
+        "value": 125000,
+        "tol_pct": 2,
+        "label": "idle bonus"
+      }
+    ],
+    "keywords": [],
+    "tools": [
+      "get_family_rules"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q47",
+    "category": "alerts",
+    "question": "Is Raj's life insurance cover adequate for our family?",
+    "reference": "Probably not: Rs.1.5 Cr is ~7.8x annual income with Rs.38L home loan and no loan-protection cover; consider 10-15x.",
+    "numbers": [],
+    "keywords": [
+      [
+        "1.5"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": "Must flag the term cover as likely inadequate/under-insured, relate it to income multiple and/or the home loan outstanding, and note the loan protection insurance was opted out or similar."
+  },
+  {
+    "id": "Q48",
+    "category": "alerts",
+    "question": "Are there any big payments coming up in the next month?",
+    "reference": "Ronaldo's college fee Rs.82,000 due 10 Jan 2027 (plus the regular EMI and SIPs).",
+    "numbers": [
+      {
+        "value": 82000,
+        "tol_pct": 1,
+        "label": "college fee"
+      }
+    ],
+    "keywords": [
+      [
+        "college",
+        "ronaldo"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q49",
+    "category": "alerts",
+    "question": "Is Ronaldo overspending his pocket money? On what?",
+    "reference": "Yes - mostly late-night weekend food delivery; Raj has topped him up several times.",
+    "numbers": [],
+    "keywords": [
+      [
+        "food",
+        "delivery",
+        "swiggy",
+        "zomato"
+      ],
+      [
+        "late",
+        "night",
+        "weekend"
+      ]
+    ],
+    "tools": [
+      "query_finances"
+    ],
+    "judge": null
+  },
+  {
+    "id": "Q50",
+    "category": "documents",
+    "question": "What happens if we pay Pavithra's school fee late?",
+    "reference": "15-day grace, then Rs.100/day up to Rs.5,000 per instalment (§2.1).",
+    "numbers": [
+      {
+        "value": 100,
+        "tol_pct": 1,
+        "label": "per day"
+      },
+      {
+        "value": 5000,
+        "tol_pct": 1,
+        "label": "cap"
+      }
+    ],
+    "keywords": [
+      [
+        "15"
+      ]
+    ],
+    "tools": [
+      "search_documents"
+    ],
+    "judge": null
+  }
+]
